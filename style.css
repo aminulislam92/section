@@ -1,0 +1,269 @@
+/* ===============
+    common css
+==================*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+    color: #000;
+}
+ul{
+    list-style: none;
+}
+img{
+    width: 100%;
+    display: inline-block;
+}
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+/* ===============
+    header css
+==================*/
+#topbar{
+    background: #FF1E1E;
+}
+.top_contain{
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 0px;
+}
+.topbar_tex{
+    display: flex;
+    gap: 20px;
+}
+.topbar_tex a{
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+}
+a.language_btn{
+    background: #fff;
+    padding: 1px 6px;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+.light_text{
+    font-size: 12px;
+    font-weight: 700;
+    color: #FF1E1E;
+    margin-right: 4px;
+}
+.light_text2{
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    background: #FF1E1E;
+    padding: 0px 3px;
+    border-radius: 6px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+}
+/* ===============
+ main header css
+==================*/
+#mainbar{
+    background: #FAF0F0;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+nav ul{
+    display: flex;
+}
+ul li a{
+    font-size: 18px;
+    font-weight: 600;
+    display: inline-block;
+    padding: 4px 10px;
+}
+.btn_course{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 30px;
+    border-radius: 15px;
+    background: linear-gradient(60deg,#FF1E1E,#FF736D);
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.btn_course img{
+    width: 25px;
+}
+.btn_course span{
+    display: inline-block;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+}
+/* ===============
+ hero section css
+==================*/
+#hero{
+    background: #FAF0F0;
+    padding-bottom: 200px;
+}
+.hero_container{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.hero_content{
+    width: 475px;
+    padding: 0 12px;
+}
+.hero_content h5{
+    font-size: 17px;
+    font-weight: 700;
+    display: flex;
+    gap: 5px;
+}
+.hero_content h5 img{
+    width: 20px;
+}
+.hero_content h1{
+    font-size: 43px;
+    font-weight: 700;
+    line-height: 55px;
+    padding: 18px 0;
+}
+.hero_content h1 span{
+    color: #FF1E1E;
+    display: block;
+}
+.hero_content p{
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(33, 37, 41);
+    margin-bottom: 25px;
+}
+.hero_content_btn{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+.hero_course_btn img, .hero_seminer_btn img{
+    width: 25px;
+}
+.hero_course_btn{
+    background: #FF1E1E;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+.hero_course_btn:hover{
+    background: #000;
+}
+.hero_seminer_btn{
+    background: #FF1E1E;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+.hero_seminer_btn:hover{
+    background: #000;
+}
+.hero_content ul li{
+    display: flex;
+    align-items: center;
+    box-align: center;
+    gap: 15px;
+    font-size: 16px;
+    margin-top: 40px;
+    width: 323px;
+}
+.hero_content ul li img{
+    width: 50px;
+}
+/* =====================
+banner midle plush shap
+========================*/
+.pluse_shap{
+
+}
+.pluse_shap img{
+    width: 15px;
+}
+/* ===============
+banner Right side
+==================*/
+.hero_banner{
+    width: 641px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 25px;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    -ms-border-radius: 25px;
+    -o-border-radius: 25px;
+    position: relative;
+}
+.hero_banner img{
+    border-radius: 25px;
+    -webkit-border-radius: 25px;
+    -moz-border-radius: 25px;
+    -ms-border-radius: 25px;
+    -o-border-radius: 25px;
+}
+.play_btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: #fff;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    -webkit-transform: translate(-50%,-50%);
+    -moz-transform: translate(-50%,-50%);
+    -ms-transform: translate(-50%,-50%);
+    -o-transform: translate(-50%,-50%);
+    cursor: pointer;
+}
+.play_btn i{
+    color: #FF1E1E;
+    font-size: 30px;
+}
